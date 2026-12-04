@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1748460691 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\algoritmo zeller\main.cpp
+	<iostream>
+	"Fecha.h"
+	<locale.h>
+	<string>
+
+1748460742 c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\algoritmo zeller\fecha.h
+
+1748460691 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\algoritmo zeller\fecha.cpp
+	<iostream>
+	"Fecha.h"
+	<iomanip>
+	<string>
+
