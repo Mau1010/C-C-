@@ -1,0 +1,1332 @@
+%PDF-1.3
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots []
+/Contents 4 0 R>>
+endobj
+4 0 obj
+<</Length 28625>>
+stream
+q
+1.000 0.000 0.000 -1.000 0.000 841.890 cm
+2 J
+0.57 w
+BT /F1 10.00 Tf ET
+0 G
+0 g
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 37.02 Tm 0 Tr (  1  ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 58.35 37.02 Tm 0 Tr (#include <iostream>) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 48.35 Tm 0 Tr (  2  ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 58.35 48.35 Tm 0 Tr (#include <string.h>) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 59.69 Tm 0 Tr (  3  ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 58.35 59.69 Tm 0 Tr (#include <cstdlib>) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 71.03 Tm 0 Tr (  4  ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 58.35 71.03 Tm 0 Tr (#include <locale.h>) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 82.37 Tm 0 Tr (  5  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 58.35 82.37 Tm 0 Tr (using namespace ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 154.35 82.37 Tm 0 Tr (std) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 172.35 82.37 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 93.71 Tm 0 Tr (  6  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 105.05 Tm 0 Tr (  7  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 58.35 105.05 Tm 0 Tr (typedef struct ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+148.35 96.38 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 105.05 Tm 0 Tr (elemConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 105.05 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 116.39 Tm 0 Tr (  8  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 116.39 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 106.35 116.39 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+130.35 107.72 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 116.39 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 116.39 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 127.72 Tm 0 Tr (  9  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 127.72 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 106.35 127.72 Tm 0 Tr (struct ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+148.35 119.06 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 127.72 Tm 0 Tr (elemConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 202.35 127.72 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 119.06 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 127.72 Tm 0 Tr (siguiente) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 262.35 127.72 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 139.06 Tm 0 Tr ( 10  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 58.35 139.06 Tm 0 Tr (} ) Tj  ET Q
+1.000 1.000 1.000 rg
+70.35 130.39 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 70.35 139.06 Tm 0 Tr (nodoConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 139.06 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 150.40 Tm 0 Tr ( 11  ) Tj  ET Q
+1.000 1.000 1.000 rg
+64.35 141.73 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 64.35 150.40 Tm 0 Tr (nodoConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 150.40 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+124.35 141.73 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 150.40 Tm 0 Tr (primeroConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 150.40 Tm 0 Tr (, *) Tj  ET Q
+1.000 1.000 1.000 rg
+214.35 141.73 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 214.35 150.40 Tm 0 Tr (ultimoConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 280.35 150.40 Tm 0 Tr (, *) Tj  ET Q
+1.000 1.000 1.000 rg
+298.35 141.73 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 298.35 150.40 Tm 0 Tr (primeroConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 370.35 150.40 Tm 0 Tr (, *) Tj  ET Q
+1.000 1.000 1.000 rg
+388.35 141.73 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 388.35 150.40 Tm 0 Tr (ultimoConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 454.35 150.40 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 161.74 Tm 0 Tr ( 12  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 161.74 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 153.07 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 161.74 Tm 0 Tr (iElementos) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 161.74 Tm 0 Tr (;) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 154.35 161.74 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+178.35 153.07 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 178.35 161.74 Tm 0 Tr (n) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 161.74 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 173.08 Tm 0 Tr ( 13  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 184.42 Tm 0 Tr ( 14  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 184.42 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 175.75 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 184.42 Tm 0 Tr (mostrarMenu) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 184.42 Tm 0 Tr (\(\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 195.76 Tm 0 Tr ( 15  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 195.76 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 195.76 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+118.35 187.09 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 195.76 Tm 0 Tr (selec) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 195.76 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 207.09 Tm 0 Tr ( 16  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 207.09 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 198.43 36.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 207.09 Tm 0 Tr (selec ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 207.09 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 142.35 207.09 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 207.09 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 218.43 Tm 0 Tr ( 17  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 218.43 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 218.43 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 218.43 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 218.43 Tm 0 Tr ("  Conjuntos con listas enlazadas.\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 358.35 218.43 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 229.77 Tm 0 Tr ( 18  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 229.77 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 229.77 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 229.77 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 229.77 Tm 0 Tr ("  Menu:\\n=============================================\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 484.35 229.77 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 241.11 Tm 0 Tr ( 19  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 241.11 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 241.11 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 241.11 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 241.11 Tm 0 Tr ("1.- Pertenencia de un elemento a un conjunto.\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 430.35 241.11 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 252.45 Tm 0 Tr ( 20  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 252.45 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 252.45 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 252.45 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 252.45 Tm 0 Tr ("2.- Salir\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 214.35 252.45 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 263.79 Tm 0 Tr ( 21  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 263.79 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 263.79 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 263.79 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 263.79 Tm 0 Tr ("Tu opción: ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 214.35 263.79 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 275.13 Tm 0 Tr ( 22  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 275.13 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 275.13 Tm 0 Tr (cin) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 275.13 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 266.46 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 275.13 Tm 0 Tr (selec) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 275.13 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 286.46 Tm 0 Tr ( 23  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 286.46 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 286.46 Tm 0 Tr (return ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+136.35 277.80 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 136.35 286.46 Tm 0 Tr (selec) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 166.35 286.46 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 297.80 Tm 0 Tr ( 24  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 64.35 297.80 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 309.14 Tm 0 Tr ( 25  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 309.14 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 300.47 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 309.14 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 309.14 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 112.35 309.14 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 309.14 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 320.48 Tm 0 Tr ( 26  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 320.48 Tm 0 Tr (void ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+94.35 311.81 102.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 320.48 Tm 0 Tr (agregarElementoC1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 320.48 Tm 0 Tr (\(\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 331.82 Tm 0 Tr ( 27  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 331.82 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 323.15 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 331.82 Tm 0 Tr (nodoConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 331.82 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+154.35 323.15 36.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 154.35 331.82 Tm 0 Tr (nuevo ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 331.82 Tm 0 Tr (= ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 202.35 331.82 Tm 0 Tr (new ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+226.35 323.15 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 226.35 331.82 Tm 0 Tr (nodoConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 274.35 331.82 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 292.35 331.82 Tm 0 Tr (/* reservación de memoria para el nuevo) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 28.35 343.16 Tm 0 Tr (elemento */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 354.50 Tm 0 Tr ( 28  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 354.50 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 354.50 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 354.50 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 345.83 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 354.50 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 354.50 Tm 0 Tr (==) Tj  ET Q
+1.000 1.000 1.000 rg
+160.35 345.83 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 160.35 354.50 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 354.50 Tm 0 Tr (\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 365.83 Tm 0 Tr ( 29  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 365.83 Tm 0 Tr (         ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 112.35 365.83 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 365.83 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 154.35 365.83 Tm 0 Tr ("No hay memoria disponible!\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 334.35 365.83 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 377.17 Tm 0 Tr ( 30  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 377.17 Tm 0 Tr (         ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 112.35 377.17 Tm 0 Tr (return) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 377.17 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 388.51 Tm 0 Tr ( 31  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 388.51 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 388.51 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 399.85 Tm 0 Tr ( 32  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 399.85 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 399.85 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 399.85 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 399.85 Tm 0 Tr ("Valor elemento " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 244.35 399.85 Tm 0 Tr (<< ++) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 391.18 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 399.85 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 286.35 399.85 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 304.35 399.85 Tm 0 Tr (": ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 328.35 399.85 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 411.19 Tm 0 Tr ( 33  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 411.19 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 411.19 Tm 0 Tr (cin) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 411.19 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 402.52 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 411.19 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 411.19 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 402.52 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 411.19 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 220.35 411.19 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 422.53 Tm 0 Tr ( 34  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 422.53 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 413.86 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 422.53 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 422.53 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+136.35 413.86 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 136.35 422.53 Tm 0 Tr (siguiente ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 422.53 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 413.86 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 422.53 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 422.53 Tm 0 Tr (; ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 244.35 422.53 Tm 0 Tr (/* el campo siguiente va a ser NULL por ser el último) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 28.35 433.87 Tm 0 Tr (elemento */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 445.20 Tm 0 Tr ( 35  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 445.20 Tm 0 Tr (      ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 94.35 445.20 Tm 0 Tr (/* ahora metemos el nuevo elemento en la lista y lo situamos) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 456.54 Tm 0 Tr ( 36  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 456.54 Tm 0 Tr (         ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 112.35 456.54 Tm 0 Tr (al final de la lista */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 467.88 Tm 0 Tr ( 37  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 467.88 Tm 0 Tr (      ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 94.35 467.88 Tm 0 Tr (/* comprobamos si la lista está vacía. si primero==NULL es que no) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 479.22 Tm 0 Tr ( 38  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 479.22 Tm 0 Tr (         ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 112.35 479.22 Tm 0 Tr (hay ningún elemento en la lista. también vale ultimo==NULL */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 490.56 Tm 0 Tr ( 39  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 490.56 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 490.56 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 490.56 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 481.89 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 490.56 Tm 0 Tr (primeroConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 490.56 Tm 0 Tr (==) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 481.89 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 490.56 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 490.56 Tm 0 Tr (\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 501.90 Tm 0 Tr ( 40  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 501.90 Tm 0 Tr (         ) Tj  ET Q
+1.000 1.000 1.000 rg
+112.35 493.23 78.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 501.90 Tm 0 Tr (primeroConj1 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 501.90 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 493.23 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 501.90 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 501.90 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 513.24 Tm 0 Tr ( 41  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 513.24 Tm 0 Tr (         ) Tj  ET Q
+1.000 1.000 1.000 rg
+112.35 504.57 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 513.24 Tm 0 Tr (ultimoConj1 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 513.24 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+196.35 504.57 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 196.35 513.24 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 513.24 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 524.57 Tm 0 Tr ( 42  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 524.57 Tm 0 Tr (         ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 524.57 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 535.91 Tm 0 Tr ( 43  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 535.91 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 535.91 Tm 0 Tr (else ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 535.91 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 547.25 Tm 0 Tr ( 44  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 547.25 Tm 0 Tr (           ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 124.35 547.25 Tm 0 Tr (/* el que hasta ahora era el último tiene que apuntar al nuevo */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 558.59 Tm 0 Tr ( 45  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 558.59 Tm 0 Tr (           ) Tj  ET Q
+1.000 1.000 1.000 rg
+124.35 549.92 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 558.59 Tm 0 Tr (ultimoConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 558.59 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 549.92 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 558.59 Tm 0 Tr (siguiente ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 262.35 558.59 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 549.92 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 558.59 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 304.35 558.59 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 569.93 Tm 0 Tr ( 46  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 569.93 Tm 0 Tr (           ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 124.35 569.93 Tm 0 Tr (/* hacemos que el nuevo sea ahora el último */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 581.27 Tm 0 Tr ( 47  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 581.27 Tm 0 Tr (           ) Tj  ET Q
+1.000 1.000 1.000 rg
+124.35 572.60 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 581.27 Tm 0 Tr (ultimoConj1 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 581.27 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 572.60 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 581.27 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 238.35 581.27 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 592.61 Tm 0 Tr ( 48  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 592.61 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 592.61 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 603.94 Tm 0 Tr ( 49  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 64.35 603.94 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 615.28 Tm 0 Tr ( 50  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 615.28 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 606.61 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 615.28 Tm 0 Tr (j ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 615.28 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 112.35 615.28 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 615.28 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 626.62 Tm 0 Tr ( 51  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 64.35 626.62 Tm 0 Tr (void ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+94.35 617.95 102.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 626.62 Tm 0 Tr (agregarElementoC2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 626.62 Tm 0 Tr (\(\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 637.96 Tm 0 Tr ( 52  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 637.96 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 629.29 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 637.96 Tm 0 Tr (nodoConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 637.96 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+154.35 629.29 36.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 154.35 637.96 Tm 0 Tr (nuevo ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 637.96 Tm 0 Tr (= ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 202.35 637.96 Tm 0 Tr (new ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+226.35 629.29 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 226.35 637.96 Tm 0 Tr (nodoConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 274.35 637.96 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 292.35 637.96 Tm 0 Tr (/* reservación de memoria para el nuevo) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 28.35 649.30 Tm 0 Tr (elemento */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 660.64 Tm 0 Tr ( 53  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 660.64 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 660.64 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 660.64 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 651.97 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 660.64 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 660.64 Tm 0 Tr (==) Tj  ET Q
+1.000 1.000 1.000 rg
+160.35 651.97 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 160.35 660.64 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 660.64 Tm 0 Tr (\)) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 671.98 Tm 0 Tr ( 54  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 671.98 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 671.98 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 683.31 Tm 0 Tr ( 55  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 683.31 Tm 0 Tr (          ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 118.35 683.31 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 683.31 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 160.35 683.31 Tm 0 Tr ("No hay memoria disponible!\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 340.35 683.31 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 694.65 Tm 0 Tr ( 56  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 694.65 Tm 0 Tr (         ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 112.35 694.65 Tm 0 Tr (return) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 694.65 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 705.99 Tm 0 Tr ( 57  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 705.99 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 705.99 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 717.33 Tm 0 Tr ( 58  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 717.33 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 717.33 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 717.33 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 717.33 Tm 0 Tr ("Valor elemento " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 244.35 717.33 Tm 0 Tr (<< ++) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 708.66 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 717.33 Tm 0 Tr (j ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 286.35 717.33 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 304.35 717.33 Tm 0 Tr (": ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 328.35 717.33 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 728.67 Tm 0 Tr ( 59  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 728.67 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 728.67 Tm 0 Tr (cin) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 728.67 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 720.00 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 728.67 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 728.67 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 720.00 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 728.67 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 220.35 728.67 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 740.01 Tm 0 Tr ( 60  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 740.01 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 731.34 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 740.01 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 740.01 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+136.35 731.34 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 136.35 740.01 Tm 0 Tr (siguiente ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 740.01 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 731.34 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 740.01 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 740.01 Tm 0 Tr (; ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 244.35 740.01 Tm 0 Tr (/* el campo siguiente va a ser NULL por ser el último) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 28.35 751.35 Tm 0 Tr (elemento */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 762.69 Tm 0 Tr ( 61  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 762.69 Tm 0 Tr (      ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 94.35 762.69 Tm 0 Tr (/* ahora metemos el nuevo elemento en la lista y lo situamos) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 774.02 Tm 0 Tr ( 62  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 774.02 Tm 0 Tr (         ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 112.35 774.02 Tm 0 Tr (al final de la lista */) Tj  ET Q
+Q
+
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots []
+/Contents 6 0 R>>
+endobj
+6 0 obj
+<</Length 39808>>
+stream
+q
+1.000 0.000 0.000 -1.000 0.000 841.890 cm
+2 J
+0.57 w
+BT /F1 10.00 Tf ET
+0 G
+1.000 1.000 1.000 rg
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 37.02 Tm 0 Tr ( 63  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 37.02 Tm 0 Tr (      ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 94.35 37.02 Tm 0 Tr (/* comprobamos si la lista está vacía. si primero==NULL es que no) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 48.35 Tm 0 Tr ( 64  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 48.35 Tm 0 Tr (         ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 112.35 48.35 Tm 0 Tr (hay ningún elemento en la lista. también vale ultimo==NULL */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 59.69 Tm 0 Tr ( 65  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 59.69 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 59.69 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 59.69 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 51.02 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 59.69 Tm 0 Tr (primeroConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 59.69 Tm 0 Tr (==) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 51.02 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 59.69 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 59.69 Tm 0 Tr (\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 71.03 Tm 0 Tr ( 66  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 71.03 Tm 0 Tr (         ) Tj  ET Q
+1.000 1.000 1.000 rg
+112.35 62.36 78.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 71.03 Tm 0 Tr (primeroConj2 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 71.03 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 62.36 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 71.03 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 71.03 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 82.37 Tm 0 Tr ( 67  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 82.37 Tm 0 Tr (         ) Tj  ET Q
+1.000 1.000 1.000 rg
+112.35 73.70 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 82.37 Tm 0 Tr (ultimoConj2 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 82.37 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+196.35 73.70 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 196.35 82.37 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 82.37 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 93.71 Tm 0 Tr ( 68  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 93.71 Tm 0 Tr (         ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 93.71 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 105.05 Tm 0 Tr ( 69  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 105.05 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 105.05 Tm 0 Tr (else ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 105.05 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 116.39 Tm 0 Tr ( 70  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 116.39 Tm 0 Tr (           ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 124.35 116.39 Tm 0 Tr (/* el que hasta ahora era el último tiene que apuntar al nuevo */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 127.72 Tm 0 Tr ( 71  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 127.72 Tm 0 Tr (           ) Tj  ET Q
+1.000 1.000 1.000 rg
+124.35 119.06 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 127.72 Tm 0 Tr (ultimoConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 127.72 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 119.06 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 127.72 Tm 0 Tr (siguiente ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 262.35 127.72 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 119.06 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 127.72 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 304.35 127.72 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 139.06 Tm 0 Tr ( 72  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 139.06 Tm 0 Tr (           ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 124.35 139.06 Tm 0 Tr (/* hacemos que el nuevo sea ahora el último */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 150.40 Tm 0 Tr ( 73  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 150.40 Tm 0 Tr (           ) Tj  ET Q
+1.000 1.000 1.000 rg
+124.35 141.73 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 150.40 Tm 0 Tr (ultimoConj2 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 150.40 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 141.73 30.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 150.40 Tm 0 Tr (nuevo) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 238.35 150.40 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 161.74 Tm 0 Tr ( 74  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 161.74 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 161.74 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 173.08 Tm 0 Tr ( 75  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 64.35 173.08 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 184.42 Tm 0 Tr ( 76  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 58.35 184.42 Tm 0 Tr (void ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 175.75 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 184.42 Tm 0 Tr (mostrarLista) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 184.42 Tm 0 Tr (\() Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 166.35 184.42 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+190.35 175.75 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 190.35 184.42 Tm 0 Tr (conjunto) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 238.35 184.42 Tm 0 Tr (\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 195.76 Tm 0 Tr ( 77  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 195.76 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 187.09 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 195.76 Tm 0 Tr (nodoConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 195.76 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+154.35 187.09 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 154.35 195.76 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 208.35 195.76 Tm 0 Tr (= ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 220.35 195.76 Tm 0 Tr (new ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+244.35 187.09 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 244.35 195.76 Tm 0 Tr (nodoConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 292.35 195.76 Tm 0 Tr (\(\); ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 316.35 195.76 Tm 0 Tr (/* lo usamos para recorrer la lista */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 207.09 Tm 0 Tr ( 78  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 207.09 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 207.09 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+118.35 198.43 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 207.09 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 207.09 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 218.43 Tm 0 Tr ( 79  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 218.43 Tm 0 Tr (      ) Tj  ET Q
+1.000 1.000 1.000 rg
+94.35 209.76 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 94.35 218.43 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 218.43 Tm 0 Tr (=) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 106.35 218.43 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 218.43 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 229.77 Tm 0 Tr ( 80  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 229.77 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 229.77 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 229.77 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 221.10 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 229.77 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 172.35 229.77 Tm 0 Tr (== ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 190.35 229.77 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 229.77 Tm 0 Tr (\) ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 221.10 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 229.77 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 262.35 229.77 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 221.10 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 229.77 Tm 0 Tr (primeroConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 346.35 229.77 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 241.11 Tm 0 Tr ( 81  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 241.11 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 241.11 Tm 0 Tr (else ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+124.35 232.44 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 124.35 241.11 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 241.11 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+190.35 232.44 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 190.35 241.11 Tm 0 Tr (primeroConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 262.35 241.11 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 252.45 Tm 0 Tr ( 82  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 252.45 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 252.45 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 252.45 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 252.45 Tm 0 Tr ("Mostrando elementos del conjunto ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 346.35 252.45 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+364.35 243.78 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 364.35 252.45 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 418.35 252.45 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 436.35 252.45 Tm 0 Tr (":\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 466.35 252.45 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 263.79 Tm 0 Tr ( 83  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 263.79 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 263.79 Tm 0 Tr (while ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 263.79 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+136.35 255.12 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 136.35 263.79 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 263.79 Tm 0 Tr (!= ) Tj  ET Q
+1.000 1.000 1.000 rg
+208.35 255.12 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 208.35 263.79 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 263.79 Tm 0 Tr (\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 275.13 Tm 0 Tr ( 84  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 275.13 Tm 0 Tr (            ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 130.35 275.13 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 275.13 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 172.35 275.13 Tm 0 Tr ("Elemento: " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 250.35 275.13 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+268.35 266.46 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 268.35 275.13 Tm 0 Tr (auxiliar) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 316.35 275.13 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+328.35 266.46 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 328.35 275.13 Tm 0 Tr (elemento ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 382.35 275.13 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 400.35 275.13 Tm 0 Tr ("  ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 424.35 275.13 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 286.46 Tm 0 Tr ( 85  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 286.46 Tm 0 Tr (            ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 277.80 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 286.46 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 286.46 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+196.35 277.80 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 196.35 286.46 Tm 0 Tr (auxiliar) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 244.35 286.46 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+256.35 277.80 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 256.35 286.46 Tm 0 Tr (siguiente) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 310.35 286.46 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 297.80 Tm 0 Tr ( 86  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 297.80 Tm 0 Tr (            ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 289.13 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 297.80 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 297.80 Tm 0 Tr (++;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 309.14 Tm 0 Tr ( 87  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 309.14 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 309.14 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 320.48 Tm 0 Tr ( 88  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 320.48 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 320.48 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 320.48 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 320.48 Tm 0 Tr ("\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 320.48 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 331.82 Tm 0 Tr ( 89  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 331.82 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 331.82 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 331.82 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+136.35 323.15 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 136.35 331.82 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 331.82 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 343.16 Tm 0 Tr ( 90  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 343.16 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 343.16 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 343.16 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 343.16 Tm 0 Tr (" elementos en el conjunto " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 310.35 343.16 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+328.35 334.49 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 328.35 343.16 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 382.35 343.16 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 400.35 343.16 Tm 0 Tr ("\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 424.35 343.16 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 354.50 Tm 0 Tr ( 91  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 354.50 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 354.50 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 354.50 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 345.83 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 354.50 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 354.50 Tm 0 Tr (==) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 136.35 354.50 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 354.50 Tm 0 Tr (\) ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 154.35 354.50 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 354.50 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 196.35 354.50 Tm 0 Tr ("El conjunto " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 286.35 354.50 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+304.35 345.83 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 304.35 354.50 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 358.35 354.50 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 376.35 354.50 Tm 0 Tr (" está vacío!!\\n\\n" ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 496.35 354.50 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 365.83 Tm 0 Tr ( 92  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 365.83 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 365.83 Tm 0 Tr (else ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 124.35 365.83 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 365.83 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 166.35 365.83 Tm 0 Tr ("\\n\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 202.35 365.83 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 377.17 Tm 0 Tr ( 93  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 64.35 377.17 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 388.51 Tm 0 Tr ( 94  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 58.35 388.51 Tm 0 Tr (void ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+88.35 379.84 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 388.51 Tm 0 Tr (pertenecia) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 388.51 Tm 0 Tr (\(\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 399.85 Tm 0 Tr ( 95  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 399.85 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 88.35 399.85 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+112.35 391.18 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 399.85 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 399.85 Tm 0 Tr (,) Tj  ET Q
+1.000 1.000 1.000 rg
+166.35 391.18 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 166.35 399.85 Tm 0 Tr (bandera ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 214.35 399.85 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 226.35 399.85 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 399.85 Tm 0 Tr (,) Tj  ET Q
+1.000 1.000 1.000 rg
+238.35 391.18 42.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 238.35 399.85 Tm 0 Tr (numConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 280.35 399.85 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 411.19 Tm 0 Tr ( 96  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 411.19 Tm 0 Tr (     ) Tj  ET Q
+1.000 1.000 1.000 rg
+88.35 402.52 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 88.35 411.19 Tm 0 Tr (nodoConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 411.19 Tm 0 Tr (*) Tj  ET Q
+1.000 1.000 1.000 rg
+148.35 402.52 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 411.19 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 202.35 411.19 Tm 0 Tr (= ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 214.35 411.19 Tm 0 Tr (new ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+238.35 402.52 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 238.35 411.19 Tm 0 Tr (nodoConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 286.35 411.19 Tm 0 Tr (\(\); ) Tj  ET Q
+q 0.596 0.596 0.851 rg BT 1 0 0 -1 310.35 411.19 Tm 0 Tr (/* lo usamos para recorrer la lista */) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 422.53 Tm 0 Tr ( 97  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 422.53 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 88.35 422.53 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 422.53 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 130.35 422.53 Tm 0 Tr ("\\nPertenencia de un elemento a un conjunto.\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 412.35 422.53 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 433.87 Tm 0 Tr ( 98  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 433.87 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 88.35 433.87 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 433.87 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 433.87 Tm 0 Tr ("Escribe el elemento que quieres buscar: ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 388.35 433.87 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 445.20 Tm 0 Tr ( 99  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 445.20 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 88.35 445.20 Tm 0 Tr (cin ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 445.20 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 436.54 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 445.20 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 445.20 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 456.54 Tm 0 Tr (100  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 456.54 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 88.35 456.54 Tm 0 Tr (do) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 456.54 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 467.88 Tm 0 Tr (101  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 467.88 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 106.35 467.88 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 467.88 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 154.35 467.88 Tm 0 Tr ("En que conjunto lo quieres buscar? \(1 o 2\): ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 430.35 467.88 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 479.22 Tm 0 Tr (102  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 479.22 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 106.35 479.22 Tm 0 Tr (cin ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 479.22 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+148.35 470.55 42.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 479.22 Tm 0 Tr (numConj) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 479.22 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 490.56 Tm 0 Tr (103  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 490.56 Tm 0 Tr (     ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 88.35 490.56 Tm 0 Tr (}) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 490.56 Tm 0 Tr (while ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 490.56 Tm 0 Tr (\(!\() Tj  ET Q
+1.000 1.000 1.000 rg
+148.35 481.89 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 490.56 Tm 0 Tr (numConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 490.56 Tm 0 Tr (== ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 214.35 490.56 Tm 0 Tr (1 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 490.56 Tm 0 Tr (|| ) Tj  ET Q
+1.000 1.000 1.000 rg
+244.35 481.89 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 244.35 490.56 Tm 0 Tr (numConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 292.35 490.56 Tm 0 Tr (== ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 310.35 490.56 Tm 0 Tr (2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 316.35 490.56 Tm 0 Tr (\)\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 501.90 Tm 0 Tr (104  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 501.90 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 88.35 501.90 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 501.90 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+112.35 493.23 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 112.35 501.90 Tm 0 Tr (numConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 160.35 501.90 Tm 0 Tr (== ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 178.35 501.90 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 501.90 Tm 0 Tr (\) ) Tj  ET Q
+1.000 1.000 1.000 rg
+196.35 493.23 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 196.35 501.90 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 250.35 501.90 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+262.35 493.23 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 262.35 501.90 Tm 0 Tr (primeroConj1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 334.35 501.90 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 513.24 Tm 0 Tr (105  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 513.24 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 88.35 513.24 Tm 0 Tr (else ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+118.35 504.57 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 513.24 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 172.35 513.24 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 504.57 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 513.24 Tm 0 Tr (primeroConj2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 256.35 513.24 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 524.57 Tm 0 Tr (106  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 524.57 Tm 0 Tr (     ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 88.35 524.57 Tm 0 Tr (while ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 524.57 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 515.91 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 524.57 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 524.57 Tm 0 Tr (!= ) Tj  ET Q
+1.000 1.000 1.000 rg
+202.35 515.91 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 202.35 524.57 Tm 0 Tr (NULL) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 524.57 Tm 0 Tr (\) {) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 535.91 Tm 0 Tr (107  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 535.91 Tm 0 Tr (            ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 130.35 535.91 Tm 0 Tr (if) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 535.91 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+148.35 527.24 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 535.91 Tm 0 Tr (elemento ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 202.35 535.91 Tm 0 Tr (== ) Tj  ET Q
+1.000 1.000 1.000 rg
+220.35 527.24 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 220.35 535.91 Tm 0 Tr (auxiliar) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 268.35 535.91 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+280.35 527.24 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 280.35 535.91 Tm 0 Tr (elemento) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 328.35 535.91 Tm 0 Tr (\)) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 547.25 Tm 0 Tr (108  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 547.25 Tm 0 Tr (                ) Tj  ET Q
+1.000 1.000 1.000 rg
+154.35 538.58 42.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 154.35 547.25 Tm 0 Tr (bandera) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 547.25 Tm 0 Tr (++;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 558.59 Tm 0 Tr (109  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 558.59 Tm 0 Tr (            ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 549.92 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 558.59 Tm 0 Tr (auxiliar ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 184.35 558.59 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+196.35 549.92 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 196.35 558.59 Tm 0 Tr (auxiliar) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 244.35 558.59 Tm 0 Tr (->) Tj  ET Q
+1.000 1.000 1.000 rg
+256.35 549.92 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 256.35 558.59 Tm 0 Tr (siguiente) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 310.35 558.59 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 569.93 Tm 0 Tr (110  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 569.93 Tm 0 Tr (      ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 569.93 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 581.27 Tm 0 Tr (111  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 581.27 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 581.27 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 112.35 581.27 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+118.35 572.60 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 118.35 581.27 Tm 0 Tr (bandera ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 166.35 581.27 Tm 0 Tr (>= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 184.35 581.27 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 581.27 Tm 0 Tr (\) ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 202.35 581.27 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 581.27 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+250.35 572.60 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 250.35 581.27 Tm 0 Tr (elemento ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 304.35 581.27 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 322.35 581.27 Tm 0 Tr (" pertence al conjunto ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 466.35 581.27 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+484.35 572.60 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 484.35 581.27 Tm 0 Tr (numConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 532.35 581.27 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 28.35 592.61 Tm 0 Tr ("\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 52.35 592.61 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 603.94 Tm 0 Tr (112  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 603.94 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 603.94 Tm 0 Tr (else ) Tj  ET Q
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 124.35 603.94 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 603.94 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 595.28 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 603.94 Tm 0 Tr (elemento ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 226.35 603.94 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 244.35 603.94 Tm 0 Tr (" no pertence al conjunto ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 406.35 603.94 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+424.35 595.28 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 424.35 603.94 Tm 0 Tr (numConj ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 472.35 603.94 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 490.35 603.94 Tm 0 Tr ("\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 514.35 603.94 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 615.28 Tm 0 Tr (113  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 615.28 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 615.28 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 615.28 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 136.35 615.28 Tm 0 Tr ("  y se encuentra " ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 256.35 615.28 Tm 0 Tr (<< ) Tj  ET Q
+1.000 1.000 1.000 rg
+274.35 606.61 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 274.35 615.28 Tm 0 Tr (bandera ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 322.35 615.28 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 340.35 615.28 Tm 0 Tr (" veces \\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 406.35 615.28 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 626.62 Tm 0 Tr (114  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 626.62 Tm 0 Tr (      ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 94.35 626.62 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 626.62 Tm 0 Tr (<< ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 142.35 626.62 Tm 0 Tr (endl) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 166.35 626.62 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 637.96 Tm 0 Tr (115  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 64.35 637.96 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 649.30 Tm 0 Tr (116  ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 58.35 649.30 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+82.35 640.63 24.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 649.30 Tm 0 Tr (main) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 649.30 Tm 0 Tr (\(\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 660.64 Tm 0 Tr (117  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 660.64 Tm 0 Tr (    ) Tj  ET Q
+1.000 1.000 1.000 rg
+82.35 651.97 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 660.64 Tm 0 Tr (setlocale) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 660.64 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+142.35 651.97 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 142.35 660.64 Tm 0 Tr (LC_CTYPE) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 660.64 Tm 0 Tr (,) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 196.35 660.64 Tm 0 Tr ("Spanish") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 250.35 660.64 Tm 0 Tr (\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 671.98 Tm 0 Tr (118  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 671.98 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 671.98 Tm 0 Tr (int ) Tj  ET Q
+BT /F1 10.00 Tf ET
+1.000 1.000 1.000 rg
+106.35 663.31 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 671.98 Tm 0 Tr (selecciona) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 166.35 671.98 Tm 0 Tr (,) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 663.31 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 671.98 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 671.98 Tm 0 Tr (,) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 663.31 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 671.98 Tm 0 Tr (conjunto) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 232.35 671.98 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 683.31 Tm 0 Tr (119  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 683.31 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 683.31 Tm 0 Tr (do) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 683.31 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 694.65 Tm 0 Tr (120  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 694.65 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 106.35 694.65 Tm 0 Tr (cout ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 694.65 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 154.35 694.65 Tm 0 Tr ("Escribe el valor de n \(entre 3 y 10\) ") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 388.35 694.65 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 705.99 Tm 0 Tr (121  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 705.99 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 106.35 705.99 Tm 0 Tr (cin ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 705.99 Tm 0 Tr (>> ) Tj  ET Q
+1.000 1.000 1.000 rg
+148.35 697.32 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 148.35 705.99 Tm 0 Tr (n) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 705.99 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 717.33 Tm 0 Tr (122  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 717.33 Tm 0 Tr (    ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 82.35 717.33 Tm 0 Tr (} ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 717.33 Tm 0 Tr (while) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 717.33 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 708.66 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 717.33 Tm 0 Tr (n ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 142.35 717.33 Tm 0 Tr (< ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 154.35 717.33 Tm 0 Tr (3 ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 166.35 717.33 Tm 0 Tr (|| ) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 708.66 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 717.33 Tm 0 Tr (n ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 717.33 Tm 0 Tr (> ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 208.35 717.33 Tm 0 Tr (10) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 220.35 717.33 Tm 0 Tr (\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 728.67 Tm 0 Tr (123  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 728.67 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 82.35 728.67 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 728.67 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 124.35 728.67 Tm 0 Tr ("Elementos del conjunto 1.\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 298.35 728.67 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 740.01 Tm 0 Tr (124  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 740.01 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 740.01 Tm 0 Tr (for) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 740.01 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+106.35 731.34 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 740.01 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 740.01 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 130.35 740.01 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 740.01 Tm 0 Tr (;) Tj  ET Q
+1.000 1.000 1.000 rg
+142.35 731.34 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 142.35 740.01 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 740.01 Tm 0 Tr (<= ) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 731.34 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 740.01 Tm 0 Tr (n) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 740.01 Tm 0 Tr (;) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 731.34 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 740.01 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 740.01 Tm 0 Tr (++\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 751.35 Tm 0 Tr (125  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 751.35 Tm 0 Tr (        ) Tj  ET Q
+1.000 1.000 1.000 rg
+106.35 742.68 102.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 751.35 Tm 0 Tr (agregarElementoC1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 208.35 751.35 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 762.69 Tm 0 Tr (126  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 762.69 Tm 0 Tr (    ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 82.35 762.69 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 774.02 Tm 0 Tr (127  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 774.02 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 82.35 774.02 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 774.02 Tm 0 Tr (<< ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 124.35 774.02 Tm 0 Tr (endl) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 148.35 774.02 Tm 0 Tr (;) Tj  ET Q
+Q
+
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/Annots []
+/Contents 8 0 R>>
+endobj
+8 0 obj
+<</Length 7918>>
+stream
+q
+1.000 0.000 0.000 -1.000 0.000 841.890 cm
+2 J
+0.57 w
+BT /F1 10.00 Tf ET
+0 G
+1.000 1.000 1.000 rg
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 37.02 Tm 0 Tr (128  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 37.02 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.627 0.000 rg BT 1 0 0 -1 82.35 37.02 Tm 0 Tr (cout) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 37.02 Tm 0 Tr (<< ) Tj  ET Q
+q 0.000 0.000 1.000 rg BT 1 0 0 -1 124.35 37.02 Tm 0 Tr ("Elementos del conjunto 2.\\n") Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 298.35 37.02 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 48.35 Tm 0 Tr (129  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 48.35 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 48.35 Tm 0 Tr (for) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 100.35 48.35 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+106.35 39.69 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 48.35 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 118.35 48.35 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 130.35 48.35 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 48.35 Tm 0 Tr (;) Tj  ET Q
+1.000 1.000 1.000 rg
+142.35 39.69 12.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 142.35 48.35 Tm 0 Tr (i ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 48.35 Tm 0 Tr (<= ) Tj  ET Q
+1.000 1.000 1.000 rg
+172.35 39.69 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 172.35 48.35 Tm 0 Tr (n) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 178.35 48.35 Tm 0 Tr (;) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 39.69 6.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 48.35 Tm 0 Tr (i) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 48.35 Tm 0 Tr (++\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 59.69 Tm 0 Tr (130  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 59.69 Tm 0 Tr (        ) Tj  ET Q
+1.000 1.000 1.000 rg
+106.35 51.02 102.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 59.69 Tm 0 Tr (agregarElementoC2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 208.35 59.69 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 71.03 Tm 0 Tr (131  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 71.03 Tm 0 Tr (    ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 82.35 71.03 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 82.37 Tm 0 Tr (132  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 82.37 Tm 0 Tr (    ) Tj  ET Q
+1.000 1.000 1.000 rg
+82.35 73.70 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 82.37 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 82.37 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 148.35 82.37 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 82.37 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 93.71 Tm 0 Tr (133  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 93.71 Tm 0 Tr (    ) Tj  ET Q
+1.000 1.000 1.000 rg
+82.35 85.04 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 93.71 Tm 0 Tr (mostrarLista) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 93.71 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+160.35 85.04 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 160.35 93.71 Tm 0 Tr (conjunto) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 208.35 93.71 Tm 0 Tr (\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 105.05 Tm 0 Tr (134  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 105.05 Tm 0 Tr (    ) Tj  ET Q
+1.000 1.000 1.000 rg
+82.35 96.38 54.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 105.05 Tm 0 Tr (conjunto ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 136.35 105.05 Tm 0 Tr (= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 148.35 105.05 Tm 0 Tr (2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 105.05 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 116.39 Tm 0 Tr (135  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 116.39 Tm 0 Tr (    ) Tj  ET Q
+1.000 1.000 1.000 rg
+82.35 107.72 72.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 82.35 116.39 Tm 0 Tr (mostrarLista) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 154.35 116.39 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+160.35 107.72 48.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 160.35 116.39 Tm 0 Tr (conjunto) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 208.35 116.39 Tm 0 Tr (\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 127.72 Tm 0 Tr (136  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 127.72 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 127.72 Tm 0 Tr (do) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 94.35 127.72 Tm 0 Tr ({) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 139.06 Tm 0 Tr (137  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 139.06 Tm 0 Tr (        ) Tj  ET Q
+1.000 1.000 1.000 rg
+106.35 130.39 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 106.35 139.06 Tm 0 Tr (selecciona ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 172.35 139.06 Tm 0 Tr (= ) Tj  ET Q
+1.000 1.000 1.000 rg
+184.35 130.39 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 184.35 139.06 Tm 0 Tr (mostrarMenu) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 250.35 139.06 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 150.40 Tm 0 Tr (138  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 150.40 Tm 0 Tr (        ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 106.35 150.40 Tm 0 Tr (if ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 150.40 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 141.73 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 150.40 Tm 0 Tr (selecciona ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 150.40 Tm 0 Tr (== ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 214.35 150.40 Tm 0 Tr (1) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 220.35 150.40 Tm 0 Tr (\){) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 161.74 Tm 0 Tr (139  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 161.74 Tm 0 Tr (            ) Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 153.07 60.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 161.74 Tm 0 Tr (pertenecia) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 190.35 161.74 Tm 0 Tr (\(\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 173.08 Tm 0 Tr (140  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 173.08 Tm 0 Tr (        ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 106.35 173.08 Tm 0 Tr (}) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 184.42 Tm 0 Tr (141  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 184.42 Tm 0 Tr (    ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 82.35 184.42 Tm 0 Tr (} ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 94.35 184.42 Tm 0 Tr (while) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 124.35 184.42 Tm 0 Tr (\() Tj  ET Q
+1.000 1.000 1.000 rg
+130.35 175.75 66.00 11.34 re f q 0.000 0.000 0.000 rg BT 1 0 0 -1 130.35 184.42 Tm 0 Tr (selecciona ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 196.35 184.42 Tm 0 Tr (!= ) Tj  ET Q
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 214.35 184.42 Tm 0 Tr (2) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 220.35 184.42 Tm 0 Tr (\);) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 195.76 Tm 0 Tr (142  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 207.09 Tm 0 Tr (143  ) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 58.35 207.09 Tm 0 Tr (    ) Tj  ET Q
+BT /F2 10.00 Tf ET
+q 0.000 0.000 0.627 rg BT 1 0 0 -1 82.35 207.09 Tm 0 Tr (return ) Tj  ET Q
+BT /F1 10.00 Tf ET
+q 0.941 0.000 0.941 rg BT 1 0 0 -1 124.35 207.09 Tm 0 Tr (0) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 130.35 207.09 Tm 0 Tr (;) Tj  ET Q
+q 0.000 0.000 0.000 rg BT 1 0 0 -1 28.35 218.43 Tm 0 Tr (144  ) Tj  ET Q
+q 1.000 0.000 0.000 rg BT 1 0 0 -1 58.35 218.43 Tm 0 Tr (}) Tj  ET Q
+Q
+
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R ]
+/Count 3
+/MediaBox [0 0 595.276 841.890]
+>>
+endobj
+9 0 obj
+<</Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+10 0 obj
+<</Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F2 9 0 R
+/F1 10 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+11 0 obj
+<<
+/Names []
+>>
+endobj
+12 0 obj
+<<
+/Producer (þÿ w x P d f D o c u m e n t   0 . 9 . 8)
+/CreationDate (D:20231108024153)
+>>
+endobj
+13 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000076779 00000 n 
+0000077074 00000 n 
+0000000009 00000 n 
+0000000098 00000 n 
+0000028774 00000 n 
+0000028863 00000 n 
+0000068722 00000 n 
+0000068811 00000 n 
+0000076880 00000 n 
+0000076979 00000 n 
+0000077189 00000 n 
+0000077221 00000 n 
+0000077329 00000 n 
+trailer
+<<
+/Size 14
+/Root 13 0 R
+/Info 12 0 R
+>>
+startxref
+77433
+%%EOF

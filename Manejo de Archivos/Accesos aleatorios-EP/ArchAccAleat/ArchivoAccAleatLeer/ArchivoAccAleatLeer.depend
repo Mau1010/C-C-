@@ -1,0 +1,51 @@
+# depslib dependency file v1.0
+1501013118 source:c:\users\joaquin\documents\codeblproy\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1501009765 source:c:\users\david\documents\00_unaq_clases\13)ene-abr_2020\iam36\clases\p_03\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1605630555 source:c:\users\davmo\documents\bkjmc\00_unaq_clases\15) sep-dic_2020\iecsa09\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1606153415 source:c:\users\jmca3\documents\bkjmc\00_unaq_clases\15) sep-dic_2020\iecsa09\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1638280760 source:c:\users\jmca3\documents\00_bkjmc\00_unaq_clases\18)_sep-dic_2021\iecsa10\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1680295482 source:d:\unaq\24)_sep_dic_2023\iecsa02_poo\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1712759645 source:c:\users\joaquin.moreno\onedrive - universidad aeronáutica en querétaro (unaq)\documentos\unaq_clases\25)_ene_abr_2024\iecsa02_poo\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1712850499 source:c:\users\joaquin.moreno\onedrive - universidad aeronáutica en querétaro (unaq)\documentos\unaq_clases\26)_may_ago_2024\iecsa02_poo\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1738166280 source:d:\0000_bkdell_unaq\vostro21ago24\unaq_clases\28)_ene_abr_2025\iecsa02_poo\clases\p_03\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
+1748999580 source:c:\users\laptop\downloads\archivoscarpeta\archaccaleat\archivoaccaleatleer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+
