@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1754587311 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\p2\proyecto p2\main.cpp
+	"avion.h"
+	<iostream>
+
+1754587311 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\p2\proyecto p2\avion.cpp
+	"avion.h"
+	<iostream>
+
+1754587311 c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\p2\proyecto p2\avion.h
+	<iostream>
+	<string>
+

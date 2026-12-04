@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1753558257 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\programación ii\p2\algoritmo_ordenamiento\main.cpp
+	<iostream>
+	<string.h>
+	<string>
+

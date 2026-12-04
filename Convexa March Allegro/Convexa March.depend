@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1763872249 source:c:\users\laptop\onedrive - universidad aeronáutica en querétaro (unaq)\pogramación iii\convexa march\main.c
+	<stdlib.h>
+	<stdio.h>
+	<allegro.h>
+
